@@ -1,0 +1,172 @@
+.bg-primary{
+    background-color: #0B121E !important;
+}
+.bg-secondary{
+    background-color: #202B3C !important;
+}
+.my-info {
+    margin-left:50px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.weather-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.weather-icon img {
+    width: 180px;
+    max-width: 200px;
+    margin-right: 200px;
+    height: auto;
+    display: block;
+}
+.con1{
+    margin-top: 50px;
+    margin-left: 100px;
+    border-radius: 10px;
+}
+.con2{
+    display: flex;
+    align-items: center;
+    margin-top: 50px;
+    border-radius: 10px;
+}
+.forecast{
+    display:flex;
+    overflow-x:auto;
+    gap:10px;
+    margin-top:15px;
+}
+
+.box{
+    background:#444;
+    border-radius:10px;
+    min-width:100px;
+    text-align:center;
+}
+.box ::-webkit-scrollbar{
+    display:none;
+}
+.day-box{
+    background:#444;
+    padding:10px 15px;
+    border-radius:10px;
+    margin-top:10px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:15px;
+}
+img{
+    width:60px;
+}
+.forecast{
+    display:flex;
+    gap:10px;
+    margin-top:15px;
+
+    overflow-x:auto;
+    scroll-behavior:smooth;
+
+    scrollbar-width:none;
+}
+
+.forecast::-webkit-scrollbar{
+    display:none;
+}
+
+/* RESPONSIVE */
+
+@media(min-width:769px) and (max-width:1220px){
+
+    .my-info{
+        flex-direction:column;
+        text-align:center;
+        margin-left:0;
+    }
+
+    .weather-icon img{
+        width:120px;
+        margin-right:0;
+    }
+
+    .con1{
+        margin-left:0;
+        margin-top:20px;
+    }
+
+    .con2{
+        margin-top:20px;
+    }
+
+    .day-box{
+        grid-template-columns:1fr 1fr;
+        gap:10px;
+
+        text-align:center;
+        padding:12px;
+    }
+
+    .day-box img{
+        margin:auto;
+    }
+
+    .day-box p{
+        margin:0;
+        font-size:14px;
+        word-break:break-word;
+    }
+
+    .box{
+        min-width:90px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    h3{
+        font-size:18px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media(max-width:425px){
+
+    .day-box{
+        grid-template-columns:1fr 1fr;
+        gap:6px;
+
+        text-align:center;
+        padding:8px;
+    }
+
+    .day-box img{
+        width:40px;
+        margin:auto;
+    }
+
+    .day-box p{
+        font-size:12px;
+        margin:0;
+        word-break:break-word;
+    }
+
+    .box{
+        min-width:80px;
+        padding:8px;
+    }
+
+    h1{
+        font-size:22px;
+    }
+
+    h3{
+        font-size:16px;
+    }
+}
